@@ -1,0 +1,377 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kaela Emmanuelle Raquel's creative technology portfolio.">
+    <title>Kaela Emmanuelle Raquel | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Georgia, 'Times New Roman', serif;
+            background-color: #fff8f6;
+            color: #46584a;
+            line-height: 1.8;
+        }
+
+        header {
+            background-color: #e7eee3;
+            padding: 25px 8%;
+            border-bottom: 1px solid #d1dfce;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            color: #607b65;
+            font-size: 1.3rem;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            color: #526b57;
+            text-decoration: none;
+            margin-left: 22px;
+            font-size: 0.95rem;
+        }
+
+        nav a:hover {
+            color: #c27f91;
+        }
+
+        .hero {
+            padding: 105px 8% 95px;
+            background: linear-gradient(135deg, #f8e4e7, #f4e9e5);
+            border-bottom: 1px solid #ead5d4;
+        }
+
+        .hero .eyebrow {
+            color: #9c7580;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 0.85rem;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.8rem, 7vw, 4.8rem);
+            line-height: 1.2;
+            margin-bottom: 20px;
+            color: #526b57;
+            font-weight: normal;
+        }
+
+        .hero h1 span {
+            color: #bd8292;
+            font-style: italic;
+        }
+
+        .hero p {
+            max-width: 650px;
+            color: #6c7168;
+            font-size: 1.1rem;
+        }
+
+        .hero-button {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 25px;
+            background-color: #78917b;
+            color: #ffffff;
+            border-radius: 4px;
+            text-decoration: none;
+            transition: background 0.2s ease;
+        }
+
+        .hero-button:hover {
+            background-color: #5f785f;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: auto;
+            padding: 70px 8%;
+        }
+
+        section {
+            margin-bottom: 80px;
+            scroll-margin-top: 30px;
+        }
+
+        .section-label {
+            color: #bd8292;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.8rem;
+            margin-bottom: 8px;
+        }
+
+        h2 {
+            color: #607b65;
+            font-size: 2.2rem;
+            font-weight: normal;
+            margin-bottom: 22px;
+        }
+
+        .about-text {
+            color: #6c7168;
+            max-width: 800px;
+            font-size: 1.05rem;
+        }
+
+        .project-card {
+            background-color: #ffffff;
+            border: 1px solid #eadbd8;
+            border-radius: 8px;
+            padding: 30px;
+            margin-bottom: 22px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(126, 102, 102, 0.09);
+        }
+
+        .project-card h3 {
+            color: #bd8292;
+            font-size: 1.45rem;
+            font-weight: normal;
+            margin-bottom: 12px;
+        }
+
+        .project-card p {
+            color: #6c7168;
+            margin-bottom: 15px;
+        }
+
+        .project-link {
+            color: #66816b;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .project-link:hover {
+            color: #bd8292;
+            text-decoration: underline;
+        }
+
+        .tag {
+            display: inline-block;
+            background-color: #e8efe5;
+            color: #607b65;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            margin: 5px 5px 0 0;
+        }
+
+        .weekly-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .weekly-grid .project-card {
+            margin-bottom: 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 35px 8%;
+            background-color: #e7eee3;
+            border-top: 1px solid #d1dfce;
+            color: #708071;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: #bd8292;
+            text-decoration: none;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 20px 6%;
+            }
+
+            nav {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            nav a {
+                margin-left: 0;
+                margin-right: 15px;
+            }
+
+            .hero {
+                padding: 75px 6%;
+            }
+
+            main {
+                padding: 50px 6%;
+            }
+
+            .project-card {
+                padding: 23px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">KER.</div>
+            <div>
+                <a href="#about">About</a>
+                <a href="#final-project">Final Project</a>
+                <a href="#weekly-work">Weekly Work</a>
+            </div>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <p class="eyebrow">Creative Technology Portfolio</p>
+        <h1>Hi, I'm <span>Kaela.</span></h1>
+        <p>
+            Welcome to my portfolio! This page documents my work exploring
+            artificial intelligence, digital creativity, and the relationship
+            between technology and human experiences.
+        </p>
+        <a href="#final-project" class="hero-button">Explore My Work</a>
+    </div>
+
+    <main>
+
+        <section id="about">
+            <p class="section-label">A Little About Me</p>
+            <h2>About Me</h2>
+            <p class="about-text">
+                I'm Kaela Emmanuelle Raquel, a student interested in political
+                science, technology, and creative storytelling. This portfolio
+                showcases projects and experiments that explore how digital
+                tools, particularly artificial intelligence, can be used for
+                research, creativity, and problem-solving. Throughout this work,
+                I have explored both the possibilities and limitations of
+                emerging technologies.
+            </p>
+        </section>
+
+        <section id="final-project">
+            <p class="section-label">Featured Project</p>
+            <h2>Final Project</h2>
+
+            <div class="project-card">
+                <h3>The Medallion of Subservience</h3>
+                <p>
+                    For my final project, I created an interactive
+                    Dungeons & Dragons-inspired adventure using Twine and
+                    SugarCube. Players must explore a fantasy world, encounter
+                    challenges, and collect three ingredients from the
+                    Ventelian Woods, Camerian Moonlake, and Spire Mountains
+                    to destroy the Medallion of Subservience.
+                </p>
+                <p>
+                    The story incorporates branching paths, player choices,
+                    challenges, and game variables. Players can visit the
+                    three destinations in any order, allowing them to shape
+                    their own adventure and experience.
+                </p>
+                <div>
+                    <span class="tag">Twine</span>
+                    <span class="tag">SugarCube</span>
+                    <span class="tag">Interactive Storytelling</span>
+                    <span class="tag">Game Design</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="weekly-work">
+            <p class="section-label">Experiments & Assignments</p>
+            <h2>Weekly Work</h2>
+
+            <div class="weekly-grid">
+
+                <div class="project-card">
+                    <h3>Local AI Experiment</h3>
+                    <p>
+                        I compared ChatGPT with Llama 3.2 running locally
+                        through Ollama by giving both models identical
+                        prompts to examine differences in writing,
+                        information presentation, and emotional intelligence.
+                    </p>
+                    <a href="README.md" class="project-link">
+                        View Project →
+                    </a>
+                    <div>
+                        <span class="tag">Artificial Intelligence</span>
+                        <span class="tag">Ollama</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <h3>AI Reflection & Process</h3>
+                    <p>
+                        I reflected on my experience comparing local and
+                        cloud-based AI, considering how ownership, privacy,
+                        control, and access influence the way people use
+                        and trust artificial intelligence.
+                    </p>
+                    <a href="reflection.md" class="project-link">
+                        Read Reflection →
+                    </a>
+                    <div>
+                        <span class="tag">Critical Reflection</span>
+                        <span class="tag">Technology & Society</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <h3>Project Documentation</h3>
+                    <p>
+                        A collection of screenshots documenting the
+                        development process, experiments, and progress
+                        behind my work.
+                    </p>
+                    <a href="process/" class="project-link">
+                        View Process →
+                    </a>
+                    <div>
+                        <span class="tag">Documentation</span>
+                        <span class="tag">Creative Process</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Designed and created by Kaela Emmanuelle Raquel.</p>
+        <p>Creative Technology Portfolio · 2026</p>
+    </footer>
+
+</body>
+</html>
